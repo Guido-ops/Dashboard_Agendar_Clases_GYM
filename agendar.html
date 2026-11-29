@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agendar Clase - GYM los Cauros</title>
     <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="agendar.css">
+    <script src="auth.js"></script>
 </head>
 <body>
     <!-- Barra lateral -->
@@ -14,6 +16,8 @@
             <a href="dashboard.html">Inicio</a>
             <a href="agendar.html">Agendar</a>
             <a href="clientes.html">Clientes</a>
+            <a href="personalTrainer.html">Personal Trainer</a>
+            <a href="asistencia.html">Asistencia</a>
         </div>
         <a href="index.html" class="btnCerrarSesion" id="btnCerrarSesion">Cerrar Sesión</a>
     </div>
@@ -38,12 +42,23 @@
                 </select>
             </div>
             <div class ="campo">
-                <label for="fecha">Fecha</label>
-                <input type="date" id="fecha">
+                <label for="fecha">Día</label>
+                <select id="fecha">
+                    <option value="">Seleccione un día</option>
+                </select>
             </div>
             <div class ="campo">
-                <label for="hora">Hora</label>
-                <input type="time" id="hora">
+                <label for="hora">Horario</label>
+                <select id="hora">
+                    <option value="">Seleccione un horario</option>
+                    <option value="07:00">07:00 - 08:00</option>
+                    <option value="09:00">09:00 - 10:00</option>
+                    <option value="11:00">11:00 - 12:00</option>
+                    <option value="15:00">15:00 - 16:00</option>
+                    <option value="17:00">17:00 - 18:00</option>
+                    <option value="19:00">19:00 - 20:00</option>
+                    <option value="20:00">20:00 - 21:00</option>
+                </select>
             </div>
             <div class="botones">
                 <button class="guardarBtn" type="submit">Agendar</button>
@@ -62,8 +77,10 @@
                 </tr>
             </thead>
             <tbody>
+                <!-- las filas se van llenar por js-->
             </tbody>
         </table>
     </main>
+    <script src="agendar.js"></script>
 </body>
 </html>

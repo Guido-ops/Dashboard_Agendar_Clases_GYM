@@ -1,0 +1,127 @@
+/* Formulario de Agendar Clase */
+
+#FormAgendar {
+    background-color: #1f1f1f;
+    border: 1px solid #2a2a2a;
+    border-top: 4px solid #c62828;
+    border-radius: 16px;
+    padding: 25px 30px;
+    max-width: 480px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#FormAgendar .campo label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+#FormAgendar select,
+#FormAgendar input {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #3a3a3a;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 300ms, box-shadow 300ms;
+}
+
+#FormAgendar select:focus,
+#FormAgendar input:focus {
+    outline: none;
+    border-color: #c62828;
+    box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.3);
+}
+
+.botones {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.guardarBtn,
+.cancelarBtn {
+    flex: 1;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    transition: background-color 300ms, border-color 300ms, transform 300ms;
+}
+
+.guardarBtn {
+    color: white;
+    background-color: #c62828;
+    border: 2px solid #c62828;
+}
+
+.guardarBtn:hover {
+    background-color: #8e1c1c;
+    border-color: #8e1c1c;
+    transform: translateY(-2px);
+}
+
+.cancelarBtn {
+    color: white;
+    background-color: transparent;
+    border: 2px solid #555555;
+}
+
+.cancelarBtn:hover {
+    border-color: white;
+    transform: translateY(-2px);
+}
+
+/* Tabla de clases agendadas */
+
+.tabla-clases {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1f1f1f;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabla-clases thead {
+    background-color: #2a2a2a;
+}
+
+.tabla-clases th,
+.tabla-clases td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #2a2a2a;
+    color: white;
+    font-size: 14px;
+}
+
+.tabla-clases tbody tr:hover {
+    background-color: #2a2a2a;
+}
+
+.tabla-clases button {
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid #c62828;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 300ms;
+}
+
+.tabla-clases button:hover {
+    background-color: #c62828;
+}

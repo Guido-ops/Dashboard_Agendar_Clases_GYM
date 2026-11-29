@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clientes</title>
     <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="clientes.css">
+    <script src="auth.js"></script>
 </head>
 <body>
     <!-- Barra lateral -->
@@ -14,6 +16,8 @@
             <a href="dashboard.html">Inicio</a>
             <a href="agendar.html">Agendar</a>
             <a href="clientes.html">Clientes</a>
+            <a href="personalTrainer.html">Personal Trainer</a>
+            <a href="asistencia.html">Asistencia</a>
         </div>
         <a href="index.html" class="btnCerrarSesion" id="btnCerrarSesion">Cerrar Sesión</a>
     </div>
@@ -23,6 +27,53 @@
         <h1>Clientes</h1>
         <p>Lista de clientes registrados en GYM Los Cauros</p>
 
+        <div class="campo">
+            <label for="buscarCliente">Buscar por nombre o apellido</label>
+            <input type="text" id="buscarCliente" placeholder="Ej: Antonio o Santibáñez">
+        </div>
+
+        <!-- Formulario de edición, oculto hasta que se presiona "Editar" en una fila -->
+        <form id="formEditarCliente" class="formEditarCliente" style="display: none;">
+            <h2>Editar Cliente</h2>
+
+            <div class="campo">
+                <label for="editNombre">Nombre</label>
+                <input type="text" id="editNombre">
+            </div>
+            <div class="campo">
+                <label for="editApellido">Apellido</label>
+                <input type="text" id="editApellido">
+            </div>
+            <div class="campo">
+                <label for="editCorreo">Correo</label>
+                <input type="text" id="editCorreo">
+            </div>
+            <div class="campo">
+                <label for="editTelefono">Telefono</label>
+                <input type="text" id="editTelefono">
+            </div>
+            <div class="campo">
+                <label for="editDireccion">Direccion</label>
+                <input type="text" id="editDireccion">
+            </div>
+            <div class="campo">
+                <label for="editPais">Pais</label>
+                <select id="editPais">
+                    <option value="CL">Chile</option>
+                    <option value="MX">México</option>
+                    <option value="US">Estados Unidos</option>
+                    <option value="ES">España</option>
+                    <option value="AR">Argentina</option>
+                    <option value="CA">Canada</option>
+                </select>
+            </div>
+
+            <div class="botones">
+                <button class="guardarBtn" type="submit">Guardar cambios</button>
+                <button class="cancelarBtn" type="button" id="btnCancelarEdicion">Cancelar</button>
+            </div>
+        </form>
+
         <table class="tabla-clientes" id="tablaClientes">
             <thead>
                 <tr>
@@ -30,6 +81,7 @@
                     <th>Apellido</th>
                     <th>Correo</th>
                     <th>Pais</th>
+                    <th>Acciones</th>
                 </tr>
             </thead>
             <tbody>
@@ -37,5 +89,6 @@
             </tbody>
         </table>
      </main>
+     <script src="clientes.js"></script>
 </body>
 </html>
