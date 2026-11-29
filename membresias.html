@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membresías - GYM Los Cauros</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="membresias.css">
+    <script src="auth.js"></script>
+</head>
+<body>
+    <!-- Barra lateral -->
+    <div class="barra-lateral">
+        <h2>GYM Los Cauros</h2>
+        <div class="menu">
+            <a href="dashboard.html">Inicio</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="personalTrainer.html">Personal Trainer</a>
+            <a href="asistencia.html">Asistencia</a>
+            <a href="membresias.html">Membresías</a>
+        </div>
+        <a href="index.html" class="btnCerrarSesion" id="btnCerrarSesion">Cerrar Sesión</a>
+    </div>
+
+    <!-- Contenido de la pagina -->
+    <main class="contenedor">
+        <h1>Membresías</h1>
+        <p>Registra el plan que paga cada cliente y revisa cuándo vence.</p>
+
+        <form id="formMembresia">
+            <label for="clienteMembresia">Cliente</label>
+            <select id="clienteMembresia">
+                <option value="">Seleccione un cliente</option>
+            </select>
+
+            <label for="planMembresia">Plan</label>
+            <select id="planMembresia">
+                <option value="">Seleccione un plan</option>
+                <option value="mensual">Mensual - $25000</option>
+                <option value="trimestral">Trimestral - $65000</option>
+                <option value="anual">Anual - $220000</option>
+            </select>
+
+            <label for="fechaInicio">Fecha de inicio</label>
+            <select id="fechaInicio">
+                <option value="">Seleccione una fecha</option>
+            </select>
+
+            <label for="montoMembresia">Monto pagado</label>
+            <input type="number" id="montoMembresia" placeholder="25000">
+
+            <button type="submit">Registrar membresía</button>
+        </form>
+
+        <h2>Membresías registradas</h2>
+
+        <table id="tablaMembresias">
+            <thead>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Plan</th>
+                    <th>Inicio</th>
+                    <th>Vencimiento</th>
+                    <th>Monto</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </main>
+
+    <!-- Modal: ventana que aparece al registrar -->
+    <div id="modalMembresia" class="modal">
+        <div class="modal-contenido">
+            <h2>Membresía registrada</h2>
+            <p id="modalTexto"></p>
+            <button type="button" id="btnCerrarModal">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="membresias.js"></script>
+</body>
+</html>

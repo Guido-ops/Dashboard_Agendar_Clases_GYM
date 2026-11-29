@@ -1,0 +1,112 @@
+/* Formulario de membresías (mismo estilo que Personal Trainer) */
+
+#formMembresia {
+    background-color: #1f1f1f;
+    border: 1px solid #2a2a2a;
+    border-top: 4px solid #c62828;
+    border-radius: 16px;
+    padding: 25px 30px;
+    max-width: 480px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formMembresia label {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+#formMembresia select,
+#formMembresia input {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #3a3a3a;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#formMembresia select:focus,
+#formMembresia input:focus {
+    outline: none;
+    border-color: #c62828;
+}
+
+/* Botones rojos (formulario y modal) */
+#formMembresia button,
+.modal-contenido button {
+    margin-top: 10px;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    background-color: #c62828;
+    border: none;
+    border-radius: 8px;
+}
+
+#formMembresia button:hover,
+.modal-contenido button:hover {
+    background-color: #8e1c1c;
+}
+
+/* Tabla */
+
+#tablaMembresias {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1f1f1f;
+}
+
+#tablaMembresias thead {
+    background-color: #2a2a2a;
+}
+
+#tablaMembresias th,
+#tablaMembresias td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #2a2a2a;
+    font-size: 14px;
+}
+
+#tablaMembresias button {
+    padding: 6px 14px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid #c62828;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#tablaMembresias button:hover {
+    background-color: #c62828;
+}
+
+/* Modal: oculto hasta que el JS lo muestre */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-contenido {
+    background-color: #1f1f1f;
+    border-top: 4px solid #c62828;
+    border-radius: 16px;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+}
