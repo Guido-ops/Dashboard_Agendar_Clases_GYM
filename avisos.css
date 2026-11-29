@@ -1,0 +1,110 @@
+
+/* Contenedor principal */
+
+.contenido-avisos {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.contenido-avisos h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contenido-avisos p {
+    margin-bottom: 30px;
+}
+
+/* Cajas del módulo */
+
+.caja-avisos {
+    background-color: #242424;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.caja-avisos h2 {
+    margin-bottom: 20px;
+}
+
+/* Formulario */
+
+#formAvisos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo-aviso {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-aviso input,
+.campo-aviso textarea {
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.campo-aviso textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Botón publicar */
+
+#formAvisos button {
+    background-color: #b91c1c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+#formAvisos button:hover {
+    background-color: #dc2626;
+}
+
+/* Tabla de avisos */
+
+#tablaAvisos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#tablaAvisos th,
+#tablaAvisos td {
+    padding: 12px;
+    border-bottom: 1px solid #444;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+#tablaAvisos th {
+    background-color: #333;
+}
+
+#tablaAvisos button {
+    background-color: #b91c1c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#tablaAvisos button:hover {
+    background-color: #dc2626;
+}
