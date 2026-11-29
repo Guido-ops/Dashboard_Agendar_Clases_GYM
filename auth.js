@@ -5,7 +5,7 @@
     const usuarioActivo = localStorage.getItem("usuarioActivo");
 
     if (!usuarioActivo) {
-        window.location.href = "login.html";
+        window.location.href = "index.html";
     }
 })();
 
