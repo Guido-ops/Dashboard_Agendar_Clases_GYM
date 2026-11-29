@@ -8,6 +8,7 @@
 
     <link rel="stylesheet" href="dashboard.css">
     <link rel="stylesheet" href="personalTrainer.css">
+    <script src="auth.js"></script>
 </head>
 <body>
 
@@ -19,9 +20,10 @@
             <a href="agendar.html">Agendar</a>
             <a href="clientes.html">Clientes</a>
             <a href="personalTrainer.html">Personal Trainer</a>
+            <a href="asistencia.html">Asistencia</a>
         </div>
 
-        <a href="index.html" class="btnCerrarSesion">
+        <a href="index.html" class="btnCerrarSesion" id="btnCerrarSesion">
             Cerrar Sesión
         </a>
     </div>
@@ -46,11 +48,22 @@
                 <option value="Pedro Soto">Pedro Soto</option>
             </select>
 
-            <label for="fechaTrainer">Fecha</label>
-            <input type="date" id="fechaTrainer" required>
+            <label for="fechaTrainer">Día</label>
+            <select id="fechaTrainer" required>
+                <option value="">Seleccione un día</option>
+            </select>
 
-            <label for="horaTrainer">Hora</label>
-            <input type="time" id="horaTrainer" required>
+            <label for="horaTrainer">Horario</label>
+            <select id="horaTrainer" required>
+                <option value="">Seleccione un horario</option>
+                <option value="07:00">07:00 - 08:00</option>
+                <option value="09:00">09:00 - 10:00</option>
+                <option value="11:00">11:00 - 12:00</option>
+                <option value="15:00">15:00 - 16:00</option>
+                <option value="17:00">17:00 - 18:00</option>
+                <option value="19:00">19:00 - 20:00</option>
+                <option value="20:00">20:00 - 21:00</option>
+            </select>
 
             <button type="submit">Agendar sesión</button>
         </form>

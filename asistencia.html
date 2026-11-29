@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistencia - GYM Los Cauros</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="asistencia.css">
+    <script src="auth.js"></script>
+</head>
+<body>
+    <!-- Barra lateral -->
+    <div class="barra-lateral">
+        <h2>GYM Los Cauros</h2>
+        <div class="menu">
+            <a href="dashboard.html">Inicio</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="personalTrainer.html">Personal Trainer</a>
+            <a href="asistencia.html">Asistencia</a>
+        </div>
+        <a href="index.html" class="btnCerrarSesion" id="btnCerrarSesion">Cerrar Sesión</a>
+    </div>
+
+    <!-- Contenido de la pagina-->
+    <main class="contenedor">
+        <h1>Asistencia</h1>
+        <p>Registra el check-in diario de los socios del gimnasio.</p>
+
+        <form id="formAsistencia">
+            <label for="clienteAsistencia">Cliente</label>
+            <select id="clienteAsistencia" required>
+                <option value="">Seleccione un cliente</option>
+            </select>
+
+            <button type="submit">Registrar asistencia</button>
+        </form>
+
+        <h2>Asistencia de hoy (<span id="fechaHoyTexto"></span>)</h2>
+
+        <div class="tabla-contenedor">
+            <table id="tablaAsistenciaHoy">
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Hora de llegada</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="asistencia.js"></script>
+</body>
+</html>

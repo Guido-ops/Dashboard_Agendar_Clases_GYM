@@ -7,6 +7,9 @@ document.addEventListener("DOMContentLoaded", function() {
     // Obtener clases agendadas
     const clases = JSON.parse(localStorage.getItem("clasesAgendadas")) || [];
 
+    // Obtener asistencias registradas
+    const asistencias = JSON.parse(localStorage.getItem("asistencias")) || [];
+
     // 1. Total de socios
     const totalSocios = usuarios.length;
 
@@ -68,5 +71,12 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
     document.getElementById("horasSemana").textContent = clasesSemana.length;
+
+    // 4. Contar asistencias registradas hoy
+    const asistenciasHoy = asistencias.filter(function(asistencia) {
+        return asistencia.fecha === fechaHoy;
+    });
+
+    document.getElementById("asistenciasHoy").textContent = asistenciasHoy.length;
 
 });

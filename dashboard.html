@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard - GYM los Cauros</title>
     <link rel="stylesheet" href="dashboard.css">
+    <script src="auth.js"></script>
 </head>
 <body>
     <!-- Barra lateral -->
@@ -15,6 +16,7 @@
             <a href="agendar.html">Agendar</a>
             <a href="clientes.html">Clientes</a>
             <a href="personalTrainer.html">Personal Trainer</a>
+            <a href="asistencia.html">Asistencia</a>
         </div>
         <a href="index.html" class="btnCerrarSesion" id="btnCerrarSesion">Cerrar Sesión</a>
     </div>
@@ -42,6 +44,10 @@
             <div class="card">
                 <div class="numero" id="proximasClases">0</div>
                 <div class="Informacion">Próximas clases</div>
+            </div>
+            <div class="card">
+                <div class="numero" id="asistenciasHoy">0</div>
+                <div class="Informacion">Asistencias de hoy</div>
             </div>
         </div>
      </main>

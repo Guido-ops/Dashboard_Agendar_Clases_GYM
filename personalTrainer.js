@@ -3,6 +3,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     const formulario = document.getElementById("formTrainer");
     const clienteSelect = document.getElementById("clienteTrainer");
+    const fechaSelect = document.getElementById("fechaTrainer");
     const tabla = document.querySelector("#tablaTrainer tbody");
 
     // Recuperar clientes registrados
@@ -31,6 +32,40 @@ document.addEventListener("DOMContentLoaded", function() {
 
         clienteSelect.appendChild(opcion);
     });
+
+    const diasSemana = ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
+
+    // Convertir una fecha a formato YYYY-MM-DD
+    function formatearFecha(fecha) {
+        const anio = fecha.getFullYear();
+        const mes = String(fecha.getMonth() + 1).padStart(2, "0");
+        const dia = String(fecha.getDate()).padStart(2, "0");
+
+        return `${anio}-${mes}-${dia}`;
+    }
+
+    // Cargar los próximos días disponibles en el select de fecha
+    function cargarDiasDisponibles(cantidadDias) {
+
+        const hoy = new Date();
+
+        for (let i = 0; i < cantidadDias; i++) {
+
+            const fecha = new Date(hoy);
+            fecha.setDate(hoy.getDate() + i);
+
+            const valor = formatearFecha(fecha);
+            const etiqueta = diasSemana[fecha.getDay()] + " " + valor;
+
+            const opcion = document.createElement("option");
+            opcion.value = valor;
+            opcion.textContent = etiqueta;
+
+            fechaSelect.appendChild(opcion);
+        }
+    }
+
+    cargarDiasDisponibles(7);
 
     // Mostrar sesiones registradas
     function mostrarSesiones() {
@@ -79,7 +114,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
         const indiceCliente = clienteSelect.value;
         const entrenador = document.getElementById("entrenador").value;
-        const fecha = document.getElementById("fechaTrainer").value;
+        const fecha = fechaSelect.value;
         const hora = document.getElementById("horaTrainer").value;
 
         // Validar campos vacíos
